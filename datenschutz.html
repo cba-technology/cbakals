@@ -11,7 +11,7 @@
 <main>
   <p><a href="./">← NAS-Backup</a></p>
   <h1>Datenschutzerklärung</h1>
-  <p class="meta">Stand: 6. Dezember 2026 (ergänzt um Gmail)</p>
+  <p class="meta">Stand: 7. Dezember 2026 (ergänzt um Kontakte)</p>
 
   <h2>Wer die App betreibt</h2>
   <p>NAS-Backup wird von einer Privatperson ausschließlich für sich und die eigene Familie betrieben.
@@ -21,10 +21,12 @@
   <p>Nach der Anmeldung mit einem Google-Konto liest NAS-Backup die Dateien in Google Drive dieses Kontos
   und deren Metadaten (Name, Ordner, Änderungsdatum). Dazu gehören auch Google-Takeout-Exporte, die der
   Kontoinhaber selbst in sein Drive legen lässt. Außerdem liest NAS-Backup die E-Mails des Kontos in Gmail
-  (ohne Spam und Papierkorb) samt ihrer Labels. Der Zugriff erfolgt ausschließlich lesend (Bereiche
-  <code>https://www.googleapis.com/auth/drive.readonly</code> und
-  <code>https://www.googleapis.com/auth/gmail.readonly</code>); es werden keine E-Mails gesendet, geändert
-  oder gelöscht. Andere Google-Daten werden über diese App nicht abgerufen.</p>
+  (ohne Spam und Papierkorb) samt ihrer Labels sowie die Kontakte des Kontos in Google Kontakte samt ihrer
+  Labels. Der Zugriff erfolgt ausschließlich lesend (Bereiche
+  <code>https://www.googleapis.com/auth/drive.readonly</code>,
+  <code>https://www.googleapis.com/auth/gmail.readonly</code> und
+  <code>https://www.googleapis.com/auth/contacts.readonly</code>); es werden keine E-Mails gesendet und
+  keine Dateien, E-Mails oder Kontakte geändert oder gelöscht. Andere Google-Daten werden über diese App nicht abgerufen.</p>
 
   <h2>Zweck</h2>
   <p>Einziger Zweck ist eine Sicherungskopie, damit die Daten bei Kontoverlust, versehentlichem Löschen
@@ -38,7 +40,8 @@
       oder das Training von KI-Modellen verwendet.</li>
     <li>Die Kopien bleiben gespeichert, solange der Kontoinhaber das wünscht. Dateien, die in Google
       Drive geändert oder gelöscht werden, bleiben noch 180 Tage als ältere Version erhalten; E-Mails
-      bleiben in der Sicherung, auch wenn sie in Gmail gelöscht werden.</li>
+      bleiben in der Sicherung, auch wenn sie in Gmail gelöscht werden; frühere Stände der Kontakte
+      bleiben als ältere Versionen erhalten.</li>
   </ul>
 
   <h2>Widerruf und Löschung</h2>
@@ -61,15 +64,17 @@
 
   <section lang="en" id="en">
     <h2>Privacy policy (English)</h2>
-    <p class="meta">Last updated: 6 December 2026 (Gmail added)</p>
+    <p class="meta">Last updated: 7 December 2026 (Contacts added)</p>
     <p><strong>Operator.</strong> NAS-Backup is run by a private individual solely for themselves and their
     family. It is not a commercial service and is not available to anyone else.</p>
     <p><strong>Data accessed.</strong> After signing in with a Google Account, NAS-Backup reads the files in
     that account's Google Drive and their metadata (name, folder, modification date), including Google
-    Takeout exports the account owner has delivered to their Drive, and the account's Gmail messages
-    (excluding spam and trash) with their labels. Access is read-only (scopes
-    <code>https://www.googleapis.com/auth/drive.readonly</code> and
-    <code>https://www.googleapis.com/auth/gmail.readonly</code>); no email is ever sent, modified or deleted.
+    Takeout exports the account owner has delivered to their Drive, the account's Gmail messages
+    (excluding spam and trash) with their labels, and the account's Google Contacts with their labels.
+    Access is read-only (scopes <code>https://www.googleapis.com/auth/drive.readonly</code>,
+    <code>https://www.googleapis.com/auth/gmail.readonly</code> and
+    <code>https://www.googleapis.com/auth/contacts.readonly</code>); no email is ever sent and no file, email
+    or contact is ever modified or deleted.
     No other Google data is accessed through this app.</p>
     <p><strong>Purpose.</strong> The only purpose is a backup copy, so the data survives account loss,
     accidental deletion or an outage at Google.</p>
@@ -78,7 +83,7 @@
     Data is never shared with third parties, never sold and never used for advertising, analytics or
     training AI models. Copies are kept as long as the account owner wishes; files changed or deleted in
     Google Drive are kept as older versions for 180 days; emails stay in the backup even if deleted in
-    Gmail.</p>
+    Gmail; earlier states of the contacts are kept as older versions.</p>
     <p><strong>Revocation and deletion.</strong> Access can be revoked at any time at
     <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> (entry
     "NAS-Backup"). Backup copies are deleted at the account owner's request. Contact: via the support
